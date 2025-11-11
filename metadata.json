@@ -1,0 +1,5 @@
+{
+  "name": "Fx Compete - Forex Trading Competition",
+  "description": "A web application for a forex trading competition. It includes user registration, a live leaderboard, and an admin dashboard to manage participants and competition progress.",
+  "requestFramePermissions": []
+}
